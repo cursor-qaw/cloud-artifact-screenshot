@@ -46,14 +46,15 @@ function App() {
           <button type="submit" className="todo-add">
             Add
           </button>
-          <button
-            type="button"
-            className="todo-add"
-            onClick={() => console.log('How are you?')}
-          >
-            How are you?
-          </button>
         </form>
+
+        <button
+          type="button"
+          className="todo-add todo-how"
+          onClick={() => console.log('How are you?')}
+        >
+          How are you?
+        </button>
 
         {todos.length === 0 ? (
           <p className="todo-empty">No tasks yet. Add one above.</p>

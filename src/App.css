@@ -60,6 +60,10 @@
   background: #1d4ed8;
 }
 
+.todo-how {
+  margin-bottom: 1.25rem;
+}
+
 .todo-empty {
   margin: 0;
   color: #64748b;
