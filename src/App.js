@@ -30,7 +30,12 @@ function App() {
       <main className="todo-panel">
         <h1 className="todo-title">To-do</h1>
 
-        <button type="button" onClick={() => console.log('How are you?')}>
+        <button
+          type="button"
+          className="todo-add"
+          style={{ marginBottom: '1rem' }}
+          onClick={() => console.log('How are you?')}
+        >
           How are you?
         </button>
 
