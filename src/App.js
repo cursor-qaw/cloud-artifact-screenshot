@@ -76,6 +76,15 @@ function App() {
             ))}
           </ul>
         )}
+
+        <button
+          type="button"
+          className="todo-add"
+          style={{ marginTop: '1.25rem' }}
+          onClick={() => console.log('How are you?')}
+        >
+          How are you?
+        </button>
       </main>
     </div>
   );
